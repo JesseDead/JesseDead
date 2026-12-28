@@ -8,13 +8,11 @@ I build software for sound, graphics and systems. Interested in how things work,
 
 | Project | Description |
 | :--- | :--- |
-| **MONO** | Native macOS hi-fi player, DSP and track analysis. Experimental LDAC transport. |
-| **PHASE** | Music-reactive fractal visualizer for Apple Silicon. |
-| **Fractal Generator** | Julia sets in C. |
-| **Voice2Post** | Python Telegram bot with SQLite. |
+| **MONO** | Native macOS hi-fi player, DSP and track analysis. Experimental LDAC transport. In development; source private. |
+| **PHASE** | Music-reactive fractal visualizer for Apple Silicon. In development. |
+| **[Fractal Generator](https://github.com/JesseDead/fractal-generator-pure-c)** | Julia sets in C. |
+| **[Voice2Post](https://github.com/JesseDead/SMM_bot)** | Python Telegram bot with SQLite. |
 
 ## Tools
 
 Swift · C · Objective-C · Metal · Python · JavaScript
-
-Working independently. Some projects are experiments; others are still in development.
